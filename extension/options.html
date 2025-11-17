@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Topstep 助理設定</title>
+    <link rel="stylesheet" href="popup.css" />
+    <style>
+      body {
+        width: auto;
+        max-width: 480px;
+        margin: 24px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Topstep 助理設定</h1>
+      <form id="settings-form">
+        <label class="field">
+          <span>翻譯介面</span>
+          <input type="checkbox" id="enableTranslation" />
+        </label>
+        <label class="field">
+          <span>最大持倉口數</span>
+          <input type="number" id="maxContracts" min="1" step="1" />
+        </label>
+        <button type="submit">儲存設定</button>
+      </form>
+      <section class="helper">
+        <p>說明：</p>
+        <ul>
+          <li>翻譯會即時處理既有元素與新出現的按鈕。</li>
+          <li>持倉限制會阻止讓淨部位超過上限的下單按鈕，仍可反向減倉。</li>
+        </ul>
+      </section>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
+
+

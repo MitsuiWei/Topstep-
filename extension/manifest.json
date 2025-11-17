@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Topstep 助理",
+  "version": "0.1.0",
+  "description": "翻譯 Topstep 操作介面並限制持倉手數，降低誤觸風險。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://app.topstep.com/*",
+    "https://trade.topstep.com/*",
+    "https://*.topsteptrader.com/*",
+    "https://topstepx.com/*"
+  ],
+  "action": {
+    "default_title": "Topstep 助理",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://app.topstep.com/*",
+        "https://trade.topstep.com/*",
+        "https://*.topsteptrader.com/*",
+        "https://topstepx.com/*"
+      ],
+      "js": [
+        "contentScript.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Topstep 助理</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Topstep 助理</h1>
+      <form id="settings-form">
+        <label class="field">
+          <span>翻譯介面</span>
+          <input type="checkbox" id="enableTranslation" />
+        </label>
+        <label class="field">
+          <span>最大持倉口數</span>
+          <input type="number" id="maxContracts" min="1" step="1" />
+        </label>
+        <button type="submit">儲存</button>
+      </form>
+      <p class="helper">
+        限制會用來阻擋讓淨部位超過上限的下單按鈕，但仍可反向平倉。
+      </p>
+      <a href="options.html" target="_blank">更多設定</a>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
+
+
